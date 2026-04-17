@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi amiga</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f0f0;
+            text-align: center;
+        }
+
+        /* Contenedor del scroll infinito */
+        .espacio-largo {
+            height: 15000px; /* Aquí es donde la obligas a deslizar muchísimo */
+            background: linear-gradient(transparent, #e0e0e0);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 50px 0;
+        }
+
+        .mensaje {
+            font-size: 1.5rem;
+            color: #555;
+            font-weight: bold;
+            padding: 500px 0; /* Espaciado entre cada texto */
+        }
+
+        .final {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: #fff;
+        }
+
+        .grafico {
+            font-size: 5rem;
+            margin-top: 20px;
+        }
+
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="espacio-largo">
+        <h1>Desliza hacia abajo...</h1>
+        <div class="mensaje">Seguí bajando...</div>
+        <div class="mensaje">Falta poco...</div>
+        <div class="mensaje">Un poquito más...</div>
+        <div class="mensaje">¿Ya te cansaste? Seguí...</div>
+        <div class="mensaje">Ya casi llegas...</div>
+        <div class="mensaje">Prometo que vale la pena...</div>
+        <div class="mensaje">Casi... casi...</div>
+    </div>
+
+    <div class="final">
+        <h2>Acá tenés "esta":</h2>
+        <div class="grafico">
+           8====D
+        </div>
+        <p>(Te dije que faltaba poco)</p>
+    </div>
+
+</body>
+</html>
